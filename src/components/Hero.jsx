@@ -1,10 +1,10 @@
 import React from 'react'
-import bgImage from '../assets/el-bistro-logo.png'
+import bgImage from '../assets/facade.jpg'
 import line from'../assets/line2.png'
 import Navbar from '../components/Navbar'
 const Hero = () => {
   return (
-    <div id="home" className='relative h-screen w-full scroll-mt-20 bg-contain bg-black bg-center bg-no-repeat' style={{ backgroundImage: `url(${bgImage})` }}>
+    <div id="home" className='relative h-screen w-full scroll-mt-20 bg-cover bg-center bg-no-repeat' style={{ backgroundImage: `url(${bgImage})` }}>
       <Navbar />
       <div data-aos="fade-up" className='relative z-20 -mt-6 flex h-full flex-col items-center justify-center px-4 text-center text-white sm:-mt-10'>
         <img src={line} alt="" className="w-40 sm:w-56" />
